@@ -1,0 +1,76 @@
+# Financial Dashboard Configuration
+# Edit this file to manage your assets. Changes are picked up automatically.
+#
+# For assets with a symbol (crypto/stocks), current_balance is calculated automatically:
+#   current_balance = real-time price × units
+#
+# For assets without real-time prices, set current_balance manually.
+#
+# Derived fields (calculated automatically):
+#   - Amount (gain/loss) = current_balance - opening_balance  
+#   - Yield = (amount / opening_balance) × 100
+
+[[assets]]
+name = "Bitcoin"
+platform = "Coinbase"
+risk_level = "High"
+classification = "Crypto"
+opening_balance = 10000.00
+units = 0.15
+symbol = "BTC"
+
+[[assets]]
+name = "Ethereum"
+platform = "Binance"
+risk_level = "High"
+classification = "Crypto"
+opening_balance = 5000.00
+units = 2.0
+symbol = "ETH"
+
+[[assets]]
+name = "Apple Inc."
+platform = "Fidelity"
+risk_level = "Medium"
+classification = "Stock"
+opening_balance = 15000.00
+units = 100
+symbol = "AAPL"
+
+[[assets]]
+name = "Microsoft"
+platform = "Fidelity"
+risk_level = "Medium"
+classification = "Stock"
+opening_balance = 20000.00
+units = 60
+symbol = "MSFT"
+
+[[assets]]
+name = "Treasury Bonds"
+platform = "TreasuryDirect"
+risk_level = "Low"
+classification = "Bond"
+opening_balance = 25000.00
+current_balance = 26250.00
+units = 25
+symbol = ""
+
+[[assets]]
+name = "Savings Account"
+platform = "Chase"
+risk_level = "Low"
+classification = "Cash"
+opening_balance = 10000.00
+current_balance = 10450.00
+units = 1
+symbol = ""
+
+[[assets]]
+name = "Solana"
+platform = "Phantom"
+risk_level = "High"
+classification = "Crypto"
+opening_balance = 3000.00
+units = 30
+symbol = "SOL"
